@@ -1,0 +1,19 @@
+==========================================
+Name: Khushboo Raghav | Roll No: 2601010038 | Date: Mon Nov 30 15:54:46 UTC 2026
+==========================================
+
+--- CPU Information ---
+CPU(s):                                  12
+Model name:                              13th Gen Intel(R) Core(TM) i5-1334U
+NUMA node0 CPU(s):                       0-11
+
+--- Memory Usage ---
+Total RAM: 7.6Gi | Used RAM: 524Mi
+
+--- Top 3 Processes by CPU Usage ---
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     86 systemd-udevd    0.0
+    155 networkd-dispat  0.0
+
+Report generated successfully.
