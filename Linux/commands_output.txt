@@ -1,0 +1,78 @@
+total 184
+drwxr-xr-x  2 khushboo khushboo  4096 Oct  3 09:35 -
+drwxr-x--- 21 khushboo khushboo  4096 Nov 30 15:06 .
+drwxr-xr-x  3 root     root      4096 Oct  3 06:37 ..
+-rw-------  1 khushboo khushboo 19045 Nov 30 12:58 .bash_history
+-rw-r--r--  1 khushboo khushboo   220 Oct  3 06:37 .bash_logout
+-rw-r--r--  1 khushboo khushboo  3771 Oct  3 06:37 .bashrc
+drwxr-x---  5 khushboo khushboo  4096 Oct  9 07:00 .cache
+drwxr-x---  5 khushboo khushboo  4096 Oct  4 05:42 .config
+drwxr-xr-x  7 khushboo khushboo  4096 Nov 13 08:19 .git
+-rw-r--r--  1 khushboo khushboo   116 Nov 11 13:10 .gitconfig
+drwxr-xr-x  2 khushboo khushboo  4096 Oct  3 06:38 .landscape
+-rw-------  1 khushboo khushboo    20 Nov 13 13:56 .lesshst
+drwx------  3 khushboo khushboo  4096 Oct  3 07:12 .local
+-rw-------  1 khushboo khushboo 12288 Oct  9 04:42 .mansi.swp
+-rw-r--r--  1 khushboo khushboo     0 Nov 30 12:11 .motd_shown
+-rw-r--r--  1 khushboo khushboo   807 Oct  3 06:37 .profile
+-rw-------  1 khushboo khushboo   742 Oct  9 04:42 .viminfo
+drwxr-xr-x  2 khushboo khushboo  4096 Oct  4 11:48 103
+drwxr-xr-x  4 khushboo khushboo  4096 Nov 30 15:07 DeveloperPortfolio
+drwxr-xr-x  3 khushboo khushboo  4096 Oct  9 16:55 Downloads
+drwxr-xr-x  2 khushboo khushboo  4096 Oct  9 04:40 code
+drwxr-xr-x  3 khushboo khushboo  4096 Oct  9 08:34 cse
+drwxr-xr-x  2 khushboo khushboo  4096 Oct  9 17:07 cse103_backups
+drwxr-xr-x  5 khushboo khushboo  4096 Nov 11 11:32 cse103_lab
+-rw-r--r--  1 khushboo khushboo     0 Oct  9 16:54 data.csv
+drwxr-xr-x  4 khushboo khushboo  4096 Nov 30 12:32 developer-portfolio
+drwxr-xr-x  2 khushboo khushboo  4096 Oct  9 16:42 downloads
+drwxr-xr-x  2 khushboo khushboo  4096 Oct 23 06:21 git-practice
+drwxr-xr-x  4 khushboo khushboo  4096 Oct 23 06:31 git-practice1
+drwxr-xr-x  3 khushboo khushboo  4096 Oct  9 06:57 khushboo
+-rw-r--r--  1 khushboo khushboo     0 Oct  9 07:24 p1.txt
+-rw-r--r--  1 khushboo khushboo     0 Oct  9 16:54 photo.jpg
+-rw-r--r--  1 khushboo khushboo     0 Oct  9 16:54 script.py
+-rw-------  1 khushboo khushboo    38 Oct  9 05:59 script1.sh.save
+-rw-r--r--  1 khushboo khushboo   407 Oct  9 06:07 script1_hello.sh
+-rwxr-xr-x  1 khushboo khushboo   475 Oct  9 06:35 script2_loops.sh
+-rwxr-xr-x  1 khushboo khushboo   458 Oct  9 06:42 script3_functions.sh
+-rwxr-xr-x  1 khushboo khushboo   526 Oct  9 16:42 script5_organizer.sh
+-rwxr-xr-x  1 khushboo khushboo   754 Oct  9 16:57 script6_sysreport.sh
+-rw-r--r--  1 khushboo khushboo     0 Oct  9 16:54 song.mp3
+-rw-r--r--  1 khushboo khushboo   104 Oct  3 15:22 students.txt
+-rw-r--r--  1 khushboo khushboo  1538 Oct  9 16:58 system_report.txt
+drwxr-xr-x  2 khushboo khushboo  4096 Oct  9 08:38 test
+-rw-r--r--  1 khushboo khushboo  5645 Nov 13 08:17 users.json
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24260 15412 ?        Ss   15:01   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  15:01   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   15:01   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  15:01   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.3  58860 25016 ?        S<s  15:01   0:00 /usr/lib/systemd/systemd-journald
+systemd+      79  0.0  0.1  22416 14524 ?        Ss   15:01   0:00 /usr/lib/systemd/systemd-resolved
+root          86  0.0  0.1  34824 12088 ?        Ss   15:01   0:00 /usr/lib/systemd/systemd-udevd
+root         149  0.0  0.0   2888  1948 ?        Ss   15:01   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         150  0.0  0.0   4472  3124 ?        Ss   15:01   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         476G  110G  367G  24% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  954G   1% /
+none            3.8G   36K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  528K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             476G  110G  367G  24% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           777M   12K  777M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       504Mi       6.9Gi       4.1Mi       291Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
