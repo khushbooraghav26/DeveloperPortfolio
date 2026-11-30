@@ -2,7 +2,7 @@
 
 Welcome to my Developer Portfolio repository! This repository showcases my practical work in Linux system administration, Bash shell scripting, REST API interaction, and web portfolio development.
 
-- **Live Portfolio Website:** [https://github.io](https://github.io)
+- **Live Portfolio Website:** https://khushbooraghav26.github.io/developer-portfolio/
 
 ## Repository Sections
 - **`Linux/`**: Linux command-line exercises, file permissions, and system navigation tasks.
@@ -12,5 +12,5 @@ Welcome to my Developer Portfolio repository! This repository showcases my pract
 - **`Screenshots/`**: Visual proof and execution screenshots of scripts and commands.
 
 ## Connect With Me
-- **GitHub:** [https://github.com](https://github.com)
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **GitHub:** https://github.com/khushbooraghav26
+- **LinkedIn:** www.linkedin.com/in/khushboo-raghav-10b3a6431
